@@ -81,8 +81,43 @@
 3. 可限定具有某种特征的topic只能部署到某些集群。
 
 ### 查看Topic
+查看Topic
+
+【场景】
+- who：公司员工
+- where：公司内网
+- when：任何时间
+
+【描述】
+1. 查看topic name、Kafka topic配置元信息和自定义元信息。
+2. 查看topic所部署的集群。
+3. 查看topic partition分布信息。
+
+【价值】
+查看Topic元信息。
+
+【约束和限制】
+1. 对于没有配置的Kafka topic配置项，显示默认值。
 
 ### 修改Topic
+修改Topic
+
+【场景】
+- who：管理员
+- where：公司内网
+- when：更改topic Kafka 配置，修改自定义元信息
+
+【描述】
+1. 可以修改Kafka topic配置元信息
+2. 可以增加、删除、修改自定义元信息。
+
+【价值】
+创建新的Topic，并部署到Kafka集群。保存和集中管理Topic元信息。
+
+【约束和限制】
+1. Topic名应只包含字母、数字和点-_，首字符必须是字母，字母全小写。不能有连续的点-_。具有唯一性。
+2. Kafka topic配置元信息均有默认值，可选。
+3. 可限定具有某种特征的topic只能部署到某些集群。
 
 ### 创建Consumer Group
 
