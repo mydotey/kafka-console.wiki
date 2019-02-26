@@ -6,9 +6,7 @@
 
 【场景】
 - who：管理员
-
 - where：公司内网
-
 - when：搭建了新的kafka集群
 
 【描述】
@@ -27,9 +25,9 @@
 查看Cluster
 
 【场景】
-who：公司员工
-where：公司内网
-when：任何时间
+- who：公司员工
+- where：公司内网
+- when：任何时间
 
 【描述】
 1. 查看cluster name、bootstrap.servers、zookeeper.connect等元信息
@@ -46,9 +44,9 @@ when：任何时间
 修改Cluster
 
 【场景】
-who：管理员
-where：公司内网
-when：集群部署结点变更（增加、减少结点）、自定义元数据变更
+- who：管理员
+- where：公司内网
+- when：集群部署结点变更（增加、减少结点）、自定义元数据变更
 
 【描述】
 1. 可以修改bootstrap.servers、zookeeper.connect
