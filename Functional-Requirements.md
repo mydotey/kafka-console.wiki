@@ -1,6 +1,22 @@
 ## Use Cases
 
 ### 创建Cluster
+【名称】
+
+
+【场景】
+who：
+where：
+when：
+
+【描述】
+
+
+【价值】
+
+
+【约束和限制】
+
 
 ### 查看Cluster
 
