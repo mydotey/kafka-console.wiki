@@ -1,1 +1,1 @@
-集群管理、Topic管理、Consumer Group管理、路由管理、数据迁移、各种监控。
+元数据管理（Cluster、Topic、Consumer Group）、路由管理、集群运维、集群监控。
