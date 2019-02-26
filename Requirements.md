@@ -12,6 +12,12 @@
 
 ### 修改Topic
 
+### 创建Consumer Group
+
+### 查看Consumer Group
+
+### 修改Consumer Group
+
 ### 增加Topic分区数
 
 ### 同一个集群迁移Topic分区
@@ -20,14 +26,24 @@
 
 ### 不同集群间迁移Topic
 
-### 创建Topic路由
+### 创建路由
 
-### 修改Topic路由
+### 修改路由
 
-### 查看Topic路由
+### 查看路由
 
 ### Cluster信息Api
 
 ### Topic信息Api
 
+### Consumer Group Api
+
 ### 路由Api
+
+### 查看Cluster监控
+
+### 查看Broker监控
+
+### 查看Topic监控
+
+### 查看Consumer监控
