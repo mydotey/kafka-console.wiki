@@ -1,5 +1,3 @@
-## use cases
-
 ### 创建Cluster
 
 ### 查看Cluster
