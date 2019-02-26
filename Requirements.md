@@ -1,1 +1,4 @@
-manager multiple kafka topics
+# Kafka Console Requirements
+
+## use cases
+
