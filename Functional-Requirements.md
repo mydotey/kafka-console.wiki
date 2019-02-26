@@ -5,11 +5,11 @@
 创建Cluster
 
 【场景】
-who：管理员
+- who：管理员
 
-where：公司内网
+- where：公司内网
 
-when：搭建了新的kafka集群
+- when：搭建了新的kafka集群
 
 【描述】
 1. 用户提供cluster name、bootstrap.servers、zookeeper.connect元信息，可添加自定义元信息。
