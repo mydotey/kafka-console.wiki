@@ -10,7 +10,7 @@ where：公司内网
 when：搭建了新的kafka集群
 
 【描述】
-1. 用户提供cluster name、bootstrap.servers、zookeeper.connect等元信息
+1. 用户提供cluster name、bootstrap.servers、zookeeper.connect元信息，可添加自定义元信息。
 2. 系统创建cluster
 
 【价值】
@@ -19,11 +19,44 @@ when：搭建了新的kafka集群
 【约束和限制】
 1. 集群名应只包含字母、数字和点-_，首字符必须是字母，字母全小写。不能有连续的点-_。具有唯一性。
 2. bootstrap.servers、zookeeper.connect采用标准的Kafka、Zookeeper配置格式。
-3. 应允许添加自定义的元数据信息。
 
 ### 查看Cluster
+【名称】
+查看Cluster
+
+【场景】
+who：公司员工
+where：公司内网
+when：任何时间
+
+【描述】
+1. 查看cluster name、bootstrap.servers、zookeeper.connect等元信息
+2. 查看cluster broker状态（active、down）
+3. 查看zookeeper结点状态（active、down）
+
+【价值】
+查看集群元信息、部署结点信息和监控。
+
+【约束和限制】
+1. 可以外链到集群、结点监控系统。
 
 ### 修改Cluster
+修改Cluster
+
+【场景】
+who：管理员
+where：公司内网
+when：集群部署结点变更（增加、减少结点）、自定义元数据变更
+
+【描述】
+1. 可以修改bootstrap.servers、zookeeper.connect
+2. 可以增加、删除、修改自定义元信息
+
+【价值】
+修改集群元信息。
+
+【约束和限制】
+1. bootstrap.servers、zookeeper.connect采用标准的Kafka、Zookeeper配置格式。
 
 ### 创建Topic
 
