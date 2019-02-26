@@ -2,21 +2,24 @@
 
 ### 创建Cluster
 【名称】
-
+创建Cluster
 
 【场景】
-who：
-where：
-when：
+who：管理员
+where：公司内网
+when：搭建了新的kafka集群
 
 【描述】
-
+1. 用户提供cluster name、bootstrap.servers、zookeeper.connect等元信息
+2. 系统创建cluster
 
 【价值】
-
+保存和集中管理集群元信息。
 
 【约束和限制】
-
+1. 集群名应只包含字母、数字和点-_，首字符必须是字母，字母全小写。不能有连续的点-_。具有唯一性。
+2. bootstrap.servers、zookeeper.connect采用标准的Kafka、Zookeeper配置格式。
+3. 应允许添加自定义的元数据信息。
 
 ### 查看Cluster
 
