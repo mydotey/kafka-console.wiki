@@ -59,6 +59,25 @@
 1. bootstrap.servers、zookeeper.connect采用标准的Kafka、Zookeeper配置格式。
 
 ### 创建Topic
+【名称】
+创建Topic
+
+【场景】
+- who：管理员
+- where：公司内网
+- when：需要新建Kafka Topic
+
+【描述】
+1. 用户提供topic name、Kafka topic配置元信息，可添加自定义元信息。
+2. 用户选择topic部署到哪个集群。
+3. 系统创建Topic。
+
+【价值】
+创建新的Topic，并部署到Kafka集群。保存和集中管理Topic元信息。
+
+【约束和限制】
+1. Topic名应只包含字母、数字和点-_，首字符必须是字母，字母全小写。不能有连续的点-_。具有唯一性。
+2. Kafka topic配置元信息均有默认值，可选。
 
 ### 查看Topic
 
